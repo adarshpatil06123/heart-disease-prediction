@@ -57,7 +57,7 @@ pip package manager
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/heart-disease-prediction.git
+git clone https://github.com/adarshpatil06123/heart-disease-prediction.git
 cd heart-disease-prediction
 ```
 
@@ -189,9 +189,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-Your Name - your.email@example.com
+Adarsh Patil - adarshpatil06123@gmail.com
 
-Project Link: [https://github.com/yourusername/heart-disease-prediction](https://github.com/yourusername/heart-disease-prediction)
+Project Link: [https://github.com/adarshpatil06123/heart-disease-prediction](https://github.com/adarshpatil06123/heart-disease-prediction)
 
 ## 🙏 Acknowledgments
 
